@@ -105,24 +105,48 @@
 }
 
 .frnkzreblog-note{
-  width:fit-content;
+  width:auto;
   max-width:calc(100% - 16px);
-  margin:14px 8px 0 auto;
-  padding:9px 12px;
-  background:#e9e9e9;
-  border-left:3px solid #bdbdbd;
+  margin:20px 8px 0;
+  padding:12px 0 0;
+  background:transparent;
+  border:0;
+  border-top:1px solid #dedede;
+  display:flex;
+  justify-content:flex-end;
+  align-items:baseline;
+  gap:8px;
   font-family:"Bai Jamjuree",sans-serif;
-  font-size:15px;
-  line-height:1.55;
-  color:#777;
-  text-align:left;
+  font-size:13px;
+  line-height:1.65;
+  color:#888;
+  text-align:right;
   word-break:break-word;
-  overflow-wrap:break-word;
+  overflow-wrap:anywhere;
 }
 
 .frnkzreblog-note b{
-  color:#4d4d4d;
-  font-weight:600;
+  display:inline-block;
+  flex-shrink:0;
+  background:#e7e7e7;
+  padding:3px 9px 2px;
+  font-family:"Chiron GoRound TC",sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:1.5;
+  letter-spacing:.5px;
+  color:#777;
+  white-space:nowrap;
+}
+
+.frnkzreblog-note span{
+  min-width:0;
+  max-width:100%;
+  font-weight:400;
+}
+
+.frnkzreblog-note:has(> span:empty){
+  display:none;
 }
 
 .frnkzreblog-stats{
@@ -226,11 +250,16 @@
   }
 
   .frnkzreblog-note{
-    width:fit-content;
     max-width:calc(100% - 8px);
-    margin:12px 4px 0 auto;
-    font-size:11px;
-    padding:8px 10px;
+    margin:16px 4px 0;
+    padding:10px 0 0;
+    font-size:12px;
+    gap:6px;
+  }
+
+  .frnkzreblog-note b{
+    font-size:10px;
+    padding:2px 7px;
   }
 
   .frnkzreblog-stats{
@@ -293,11 +322,16 @@
   }
 
   .frnkzreblog-note{
-    width:fit-content;
     max-width:calc(100% - 4px);
-    margin:10px 2px 0 auto;
-    font-size:10.5px;
-    padding:7px 9px;
+    margin:14px 2px 0;
+    padding:8px 0 0;
+    font-size:11px;
+    gap:5px;
+  }
+
+  .frnkzreblog-note b{
+    font-size:9px;
+    padding:2px 6px;
   }
 
   .frnkzreblog-stats,
