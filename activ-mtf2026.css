@@ -81,8 +81,46 @@ color:var(--mtm-blue);
 margin-left:28%;
 }
 
+.ddmtm-subtitle-align{
+display:grid;
+grid-template-columns:minmax(0,1fr);
+width:max-content;
+max-width:100%;
+transform:translateX(44px);
+}
+
+.ddmtm-subtitle-align::before,.ddmtm-subtitle-align::after{
+grid-area:1/1;
+visibility:hidden;
+height:0;
+line-height:0;
+font-family:'Fredoka',sans-serif;
+font-weight:700;
+letter-spacing:-.07em;
+white-space:nowrap;
+padding:0 3px;
+pointer-events:none;
+}
+
+.ddmtm-subtitle-align::before{
+content:"MY TOP 5";
+font-size:clamp(32px,7.4vw,83px);
+}
+
+.ddmtm-subtitle-align::after{
+content:"MOVIES";
+font-size:clamp(39px,8.7vw,100px);
+margin-left:4px;
+}
+
 .ddmtm-subtitle{
-display:inline-block;
+grid-area:1/1;
+justify-self:center;
+display:block;
+width:max-content;
+max-width:100%;
+margin:0;
+text-align:center;
 border:1px solid var(--mtm-ink);
 border-radius:30px;
 background:var(--mtm-paper);
@@ -503,6 +541,14 @@ font-size:clamp(23px,5.5vw,35px);
 margin-bottom:14px;
 }
 
+.ddmtm-subtitle-align::before{
+font-size:clamp(25px,7.3vw,43px);
+}
+
+.ddmtm-subtitle-align::after{
+font-size:clamp(29px,8.35vw,49px);
+}
+
 .ddmtm-subtitle{
 padding:5px 7px;
 font-size:11px;
@@ -569,6 +615,10 @@ grid-template-columns:1fr;
 
 .ddmtm-heading{
 text-align:center;
+}
+
+.ddmtm-subtitle-align{
+margin:0 auto;
 }
 
 .ddmtm-title span{
