@@ -75,13 +75,13 @@ font-size:clamp(39px,8.7vw,100px);
 margin-left:4px;
 }
 
-.ddmtmr-title span:nth-child(3){
+.ddmtm-title span:nth-child(3){
 font-size:clamp(27px,5vw,57px);
-color:var(--mtmr-blue);
+color:var(--mtm-blue);
 margin-left:26%;
 }
 
-.ddmtmr-subtitle-align{
+.ddmtm-subtitle-align{
 display:grid;
 grid-template-columns:minmax(0,1fr);
 width:max-content;
