@@ -75,18 +75,18 @@ font-size:clamp(39px,8.7vw,100px);
 margin-left:4px;
 }
 
-.ddmtm-title span:nth-child(3){
+.ddmtmr-title span:nth-child(3){
 font-size:clamp(27px,5vw,57px);
-color:var(--mtm-blue);
-margin-left:28%;
+color:var(--mtmr-blue);
+margin-left:26%;
 }
 
-.ddmtm-subtitle-align{
+.ddmtmr-subtitle-align{
 display:grid;
 grid-template-columns:minmax(0,1fr);
 width:max-content;
 max-width:100%;
-transform:translate(44px,-20px);
+transform:translate(38px,-20px);
 }
 
 .ddmtm-subtitle-align::before,.ddmtm-subtitle-align::after{
