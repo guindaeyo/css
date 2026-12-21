@@ -25,6 +25,7 @@ overflow-wrap:anywhere;
 .ddmtm-inner{
 width:100%;
 max-width:860px;
+container-type:inline-size;
 margin:0 auto;
 display:flex;
 flex-direction:column;
@@ -87,6 +88,7 @@ grid-template-columns:minmax(0,1fr);
 width:max-content;
 max-width:100%;
 transform:translate(38px,-20px);
+transform:translate(clamp(0px,calc(13cqw - 64px),38px),-20px);
 }
 
 .ddmtm-subtitle-align::before,.ddmtm-subtitle-align::after{
@@ -547,6 +549,10 @@ font-size:clamp(25px,7.3vw,43px);
 
 .ddmtm-subtitle-align::after{
 font-size:clamp(29px,8.35vw,49px);
+}
+
+.ddmtm-subtitle-align{
+transform:translate(0px,-8px);
 }
 
 .ddmtm-subtitle{
