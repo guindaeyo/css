@@ -552,9 +552,6 @@ text-align:center;
 .ddmtmr-wrap .ddmtmr-participant .ddmtmr-avatar .ddmtmr-image,
 .ddmtmr-wrap .ddmtmr-list .ddmtmr-poster .ddmtmr-image{
 --mtmr-cover-zoom:max(1,var(--mtmr-zoom,1));
---mtmr-pan-limit:calc((var(--mtmr-cover-zoom) - 1) * 50%);
---mtmr-pan-x:clamp(calc(-1 * var(--mtmr-pan-limit)),var(--mtmr-x,0%),var(--mtmr-pan-limit));
---mtmr-pan-y:clamp(calc(-1 * var(--mtmr-pan-limit)),var(--mtmr-y,0%),var(--mtmr-pan-limit));
 position:absolute!important;
 inset:0!important;
 width:100%!important;
@@ -563,8 +560,8 @@ display:block!important;
 background-image:var(--mtmr-image,none)!important;
 background-repeat:no-repeat!important;
 background-size:cover!important;
-background-position:clamp(0%,calc(50% - var(--mtmr-x,0%)),100%) clamp(0%,calc(50% - var(--mtmr-y,0%)),100%)!important;
-transform:translate(var(--mtmr-pan-x),var(--mtmr-pan-y)) scale(var(--mtmr-cover-zoom))!important;
+background-position:center!important;
+transform:translate(var(--mtmr-x,0%),var(--mtmr-y,0%)) scale(var(--mtmr-cover-zoom))!important;
 transform-origin:center!important;
 }
 
