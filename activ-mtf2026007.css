@@ -549,6 +549,7 @@ text-align:center;
 
 }
 
+.ddmtmr-wrap .ddmtmr-participant .ddmtmr-avatar .ddmtmr-image,
 .ddmtmr-wrap .ddmtmr-list .ddmtmr-poster .ddmtmr-image{
 --mtmr-cover-zoom:max(1,var(--mtmr-zoom,1));
 --mtmr-pan-limit:calc((var(--mtmr-cover-zoom) - 1) * 50%);
